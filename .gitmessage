@@ -1,0 +1,31 @@
+# Commit message template
+#
+# Format:
+#   <type>(<scope>): <subject>
+#
+# Type hints
+#   feat     new capability
+#   fix      bug fix
+#   docs     documentation only
+#   test     tests only
+#   refactor code change that keeps behavior
+#   chore    maintenance
+#
+# Scope hints
+#   cli       command-line entry point
+#   install   setup and installation
+#   template  .gitmessage content
+#   tests     test harness
+#   docs      README and examples
+#   config    TOML settings
+#
+# Subject rules
+#   - imperative mood: add, fix, document
+#   - no trailing period
+#   - 72 characters or fewer
+#
+# Body
+#   Explain the reason for the change.
+#
+# Footer
+#   Refs: #123

@@ -1,0 +1,12 @@
+# Shared settings for the commit template and the message checker.
+[template]
+path = ".gitmessage"
+
+[types]
+values = ["feat", "fix", "docs", "test", "refactor", "chore"]
+
+[scopes]
+values = ["cli", "install", "template", "tests", "docs", "config"]
+
+[message]
+max_subject_length = 72
