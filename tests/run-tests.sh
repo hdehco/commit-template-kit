@@ -69,4 +69,7 @@ case "$stdin_subject" in
   *) fail "reads standard input" ;;
 esac
 
+"$ROOT_DIR/tests/test-local-install.sh" >/dev/null
+pass "local install mode"
+
 printf 'all tests passed\n'
